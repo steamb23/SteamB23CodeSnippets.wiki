@@ -1,5 +1,3 @@
-`SteamB23.Security.ISecureValueType<T>`
-====================================
 값을 암호화하여 저장하는 메서드를 정의합니다.
 
 ## `T Value {get; set;}`
