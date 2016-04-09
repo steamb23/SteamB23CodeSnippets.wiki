@@ -5,5 +5,5 @@
 ## `T Value {get; set;}`
 암호화 되지 않은 값을 설정하거나 가져옵니다.
 
-## `long RawValue{get;}`
+## `long RawValue {get;}`
 암호화된 값을 가져옵니다.
